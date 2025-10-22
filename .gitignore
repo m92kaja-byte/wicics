@@ -1,0 +1,48 @@
+# Dotnet build output
+api/bin/
+api/obj/
+
+# User secrets / local overrides
+api/appsettings.*.Local.json
+api/appsettings.*.Development.json
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/.turbo/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Docker
+.docker-compose.override.yml
+
+# VS Code / JetBrains / Rider / etc.
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# npm package locks (respect whichever managers you standardize on)
+web/package-lock.json
+web/pnpm-lock.yaml
+web/yarn.lock

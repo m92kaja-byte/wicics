@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "events": "Événements",
+    "gallery": "Galerie",
+    "admin": "Admin"
+  },
+  "hero": {
+    "title": "Bienvenue chez Wici",
+    "cta": "En savoir plus"
+  },
+  "footer": {
+    "rights": "Tous droits réservés"
+  },
+  "actions": {
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "switchToPolish": "Polonais",
+    "switchToFrench": "Français"
+  },
+  "admin": {
+    "loginTitle": "Connexion administrateur",
+    "loginSubtitle": "Connectez-vous pour gérer le contenu de la communauté Wici.",
+    "email": "Email",
+    "password": "Mot de passe",
+    "invalidCredentials": "Email ou mot de passe incorrect.",
+    "genericError": "Une erreur est survenue. Réessayez.",
+    "dashboardTitle": "Tableau de bord administrateur",
+    "dashboardSubtitle": "Gérez les événements, les galeries et la communication.",
+    "quickActions": "Actions rapides",
+    "logoutCta": "Déconnexion",
+    "stats": {
+      "events": "Événements à venir",
+      "submissions": "Nouvelles demandes",
+      "galleries": "Galeries actives"
+    },
+    "actions": {
+      "addEvent": "Ajouter un nouvel événement",
+      "updateGallery": "Mettre à jour la description de la galerie",
+      "sendNewsletter": "Envoyer une newsletter à la communauté"
+    }
+  }
+}

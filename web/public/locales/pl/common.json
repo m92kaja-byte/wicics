@@ -1,0 +1,43 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "events": "Wydarzenia",
+    "gallery": "Galeria",
+    "admin": "Panel"
+  },
+  "hero": {
+    "title": "Witaj w Wici",
+    "cta": "Poznaj więcej"
+  },
+  "footer": {
+    "rights": "Wszystkie prawa zastrzeżone"
+  },
+  "actions": {
+    "login": "Zaloguj się",
+    "logout": "Wyloguj",
+    "switchToPolish": "Polski",
+    "switchToFrench": "Francuski"
+  },
+  "admin": {
+    "loginTitle": "Logowanie administratora",
+    "loginSubtitle": "Zaloguj się, aby zarządzać treściami społeczności Wici.",
+    "email": "Email",
+    "password": "Hasło",
+    "invalidCredentials": "Nieprawidłowy email lub hasło.",
+    "genericError": "Coś poszło nie tak. Spróbuj ponownie.",
+    "dashboardTitle": "Panel administracyjny",
+    "dashboardSubtitle": "Zarządzaj wydarzeniami, galeriami i komunikacją.",
+    "quickActions": "Szybkie akcje",
+    "logoutCta": "Wyloguj",
+    "stats": {
+      "events": "Nadchodzące wydarzenia",
+      "submissions": "Nowe zgłoszenia",
+      "galleries": "Aktywne galerie"
+    },
+    "actions": {
+      "addEvent": "Dodaj nowe wydarzenie",
+      "updateGallery": "Aktualizuj opis galerii",
+      "sendNewsletter": "Wyślij newsletter do społeczności"
+    }
+  }
+}
